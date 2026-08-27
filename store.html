@@ -1,0 +1,292 @@
+<html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Agri & Electric Fence Solutions - කන්ඩා යට බඳ සල්</title>
+    <style>
+        :root {
+            --primary: #1b5e20;
+            --secondary: #2e7d32;
+            --accent: #ff9800;
+            --bg-color: #f4f7f6;
+            --text-main: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: #0f3812;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 0.9rem;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1350&q=80') center/cover;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #ddd;
+        }
+
+        .btn {
+            background-color: var(--accent);
+            color: white;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #e68a00;
+            transform: translateY(-2px);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        /* Products Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-img {
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-content h3 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+
+        .product-content p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--accent);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Notice Bar -->
+    <div class="top-bar">
+        ⚡ අලි ඇතුන්ගෙන් වගාව ආරක්ෂා කරගන්න - දිවයින පුරා බෙදාහැරීම සිදු කෙරේ! | අමතන්න: 077-1234567
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🌿 Smart Agri Fences</div>
+        <nav>
+            <ul>
+                <li><a href="#">මුල් පිටුව</a></li>
+                <li><a href="#products">නිෂ්පාදන</a></li>
+                <li><a href="#contact">අප අමතන්න</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>නවීන තාක්ෂණයෙන් වගාව සුරක්ෂිත කරන්න</h1>
+        <p>ස්මාර්ට් විදුලි වැට පද්ධති සහ උසස් තත්ත්වයේ කෘෂිකාර්මික උපකරණ දැන් වඩාත් විශ්වාසනීයව අපෙන් ලබාගන්න.</p>
+        <a href="#products" class="btn">භාණ්ඩ බලන්න</a>
+    </section>
+
+    <!-- Products Section -->
+    <div class="container" id="products">
+        <h2 class="section-title">අපගේ ප්‍රධාන නිෂ්පාදන</h2>
+        <div class="products-grid">
+            
+            <!-- Item 1 -->
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="product-content">
+                    <h3>Smart Fence Energizer</h3>
+                    <p>දුරකථනය මඟින් පාලනය කළ හැකි අධි බලැති විදුලි වැට පාලක ඒකකය.</p>
+                    <span class="price">රු. 88,000/=</span>
+                    <a href="https://wa.me/94771234567?text=من%20މි%20භාණ්ඩය%20ගැනීමට%20කැමැත්තෙමි:%20Smart%20Fence%20Energizer" target="_blank" class="btn">WhatsApp හරහා විමසන්න</a>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="product-content">
+                    <h3>Solar Agri System</h3>
+                    <p>සූර්ය බලශක්තියෙන් ක්‍රියාත්මක වන ස්වයංක්‍රීය විදුලි වැට පද්ධතිය.</p>
+                    <span class="price">රු. 145,000/=</span>
+                    <a href="https://wa.me/94771234567?text=من%20މි%20භාණ්ඩය%20ගැනීමට%20කැමැත්තෙමි:%20Solar%20Agri%20System" target="_blank" class="btn">WhatsApp හරහා විමසන්න</a>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1592417817098-8f3d691a4bf5?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="product-content">
+                    <h3>Galvanized Fence Wires</h3>
+                    <p>මල නොබැඳෙන, කල් පවතින උසස්ම තත්ත්වයේ විදුලි වැට කම්බි රෝල්.</p>
+                    <span class="price">රු. 3,500/=</span>
+                    <a href="https://wa.me/94771234567?text=من%20މි%20භාණ්ඩය%20ගැනීමට%20කැමැත්තෙමි:%20Galvanized%20Fence%20Wires" target="_blank" class="btn">WhatsApp හරහා විමසන්න</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="container" id="contact">
+        <div class="contact-section">
+            <h2>අප හා සම්බන්ධ වන්න</h2>
+            <p>ඔබගේ වගාවට ගැලපෙන විදුලි වැට පද්ධතියක් සැලසුම් කර ගැනීමට අපට කතා කරන්න.</p>
+            <p style="margin-top: 15px; font-weight: bold; font-size: 1.2rem; color: var(--primary);">දුරකථන: 077-1234567 / 037-2233445</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Smart Agri & Electric Fences. සියලු හිමිකම් ඇවිරිණි.</p>
+    </footer>
+
+</body>
+</html>
